@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua To-Do List | Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app-container">
+        
+        <header class="app-header">
+            <h1>Minhas Tarefas</h1>
+            <p id="date-display"></p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <input type="text" id="task-input" placeholder="O que precisa ser feito?" aria-label="Nova tarefa">
+                <button id="add-btn" title="Adicionar tarefa">
+                    <span>+</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="list-section">
+            <ul id="task-list">
+                </ul>
+        </section>
+
+        <footer class="app-footer">
+            <span id="task-count">0 tarefas pendentes</span>
+            <div class="filters">
+                <button class="filter-btn active">Todas</button>
+                <button class="filter-btn">Pendentes</button>
+                <button class="filter-btn">Concluídas</button>
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
